@@ -1,10 +1,16 @@
 # atlas-024-kontra
 
-Open-source Rust sampler aiming to load Kontakt & UVI/Falcon libraries
+**Layer bank** · Layer samples across key and velocity ranges.
+
+![Atlas 024 Layer bank CLAP editor with Velocity, Tune, Stack and Decay controls](docs/screenshot.png)
+
+[More in Samplers and loops](https://github.com/offlineartisan/gedk-atlas#samplers-and-loops) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [DerpcatMusic/KONTRA](https://github.com/DerpcatMusic/KONTRA) (Apache-2.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Open-source Rust sampler aiming to load Kontakt & UVI/Falcon libraries
 
 ## Download (Linux & macOS CLAP)
 
